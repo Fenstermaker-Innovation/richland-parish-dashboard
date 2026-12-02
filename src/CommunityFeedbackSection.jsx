@@ -22,7 +22,7 @@ export default function CommunityFeedbackSection() {
   return (
     <section
       id="community-feedback"
-      className="bg-ivory py-20 lg:py-28"
+      className="bg-sand py-20 lg:py-28"
     >
       <div className="max-w-6xl mx-auto px-6 lg:px-12">
 
@@ -47,7 +47,7 @@ export default function CommunityFeedbackSection() {
         <div className="grid md:grid-cols-2 gap-6 mb-8">
 
           {/* Part A */}
-          <div className="border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
+          <div className="bg-ivory border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
             <p className="font-sans text-xs font-semibold uppercase tracking-widest text-brown mb-3">
               Part A
             </p>
@@ -72,7 +72,7 @@ export default function CommunityFeedbackSection() {
           </div>
 
           {/* Part B */}
-          <div className="border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
+          <div className="bg-ivory border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
             <p className="font-sans text-xs font-semibold uppercase tracking-widest text-brown mb-3">
               Part B
             </p>
