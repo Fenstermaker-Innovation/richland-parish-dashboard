@@ -1,6 +1,23 @@
+import { useState } from "react"
+import CommunityFeedbackMap from "./components/CommunityFeedbackMap.jsx"
+
 export default function CommunityFeedbackSection() {
-  const surveyUrl =
-    "https://survey123.arcgis.com/share/36d34e24044a4208a64b37cbfb1c2900"
+  const [activeSurvey, setActiveSurvey] = useState(null)
+
+  const surveys = {
+    A: {
+      title: "Community Priorities Survey",
+      url: "https://arcg.is/05HCSD0"
+    },
+    B: {
+      title: "Interactive Mapping Survey",
+      url: "https://arcg.is/1OvKn03"
+    }
+  }
+
+  const toggleSurvey = (survey) => {
+    setActiveSurvey(current => current === survey ? null : survey)
+  }
 
   return (
     <section
@@ -8,6 +25,8 @@ export default function CommunityFeedbackSection() {
       className="bg-ivory py-20 lg:py-28"
     >
       <div className="max-w-6xl mx-auto px-6 lg:px-12">
+
+        {/* Section introduction */}
         <div className="text-center mb-12">
           <p className="font-sans text-xs font-semibold uppercase tracking-widest text-brown mb-4">
             Help Shape the Future of Richland Parish
@@ -24,28 +43,112 @@ export default function CommunityFeedbackSection() {
           </p>
         </div>
 
-        <div className="border border-forest/30 rounded-lg overflow-hidden bg-white shadow-sm">
-          <iframe
-            src={`${surveyUrl}?hide=navbar`}
-            title="Richland Parish Community Feedback Survey"
-            className="w-full h-[850px] lg:h-[1000px]"
-            loading="lazy"
-            allow="geolocation"
-          />
+        {/* Survey selection cards */}
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
+
+          {/* Part A */}
+          <div className="border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
+            <p className="font-sans text-xs font-semibold uppercase tracking-widest text-brown mb-3">
+              Part A
+            </p>
+
+            <h3 className="font-serif text-2xl text-forest font-semibold mb-4">
+              Community Priorities Survey
+            </h3>
+
+            <p className="font-sans text-charcoal leading-relaxed mb-6 flex-grow">
+              Share your priorities for development, growth,
+              infrastructure, and community services in Richland Parish.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => toggleSurvey("A")}
+              aria-expanded={activeSurvey === "A"}
+              className="btn-primary rounded-md text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+            >
+              {activeSurvey === "A" ? "Close Survey" : "Take the Survey"}
+            </button>
+          </div>
+
+          {/* Part B */}
+          <div className="border border-forest rounded-lg p-6 lg:p-8 flex flex-col">
+            <p className="font-sans text-xs font-semibold uppercase tracking-widest text-brown mb-3">
+              Part B
+            </p>
+
+            <h3 className="font-serif text-2xl text-forest font-semibold mb-4">
+              Interactive Mapping Survey
+            </h3>
+
+            <p className="font-sans text-charcoal leading-relaxed mb-6 flex-grow">
+              Identify locations with existing concerns or future
+              opportunities. You may submit multiple locations.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => toggleSurvey("B")}
+              aria-expanded={activeSurvey === "B"}
+              className="btn-primary rounded-md text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
+            >
+              {activeSurvey === "B" ? "Close Survey" : "Submit a Location"}
+            </button>
+          </div>
         </div>
 
-        <p className="font-sans text-sm text-charcoal text-center mt-6">
-          Having trouble viewing the survey?{" "}
-          <a
-            href={surveyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-forest font-semibold underline underline-offset-4 hover:text-brown focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
-          >
-            Open the survey in a new tab
-          </a>
-          .
-        </p>
+        {/* Expanded survey */}
+        {activeSurvey && (
+          <div className="mb-12">
+            <h3 className="font-serif text-2xl text-forest font-semibold mb-4">
+              {surveys[activeSurvey].title}
+            </h3>
+
+            <div className="border border-forest/30 rounded-lg overflow-hidden bg-white shadow-sm">
+              <iframe
+                key={activeSurvey}
+                src={surveys[activeSurvey].url}
+                title={surveys[activeSurvey].title}
+                className="w-full h-[850px] lg:h-[1000px]"
+                loading="lazy"
+                allow="geolocation"
+              />
+            </div>
+
+            <p className="font-sans text-sm text-charcoal text-center mt-6">
+              Having trouble viewing the survey?{" "}
+              <a
+                href={surveys[activeSurvey].url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-forest font-semibold underline underline-offset-4 hover:text-brown"
+              >
+                Open the survey in a new tab
+              </a>.
+            </p>
+          </div>
+        )}
+
+        {/* Interactive community map */}
+        <div className="mt-16 pt-12 border-t border-forest/30">
+
+          <div className="text-center mb-8">
+            <h3 className="font-serif text-3xl lg:text-4xl text-forest font-semibold mb-4">
+              Richland Parish Community Map
+            </h3>
+
+            <p className="font-sans text-charcoal leading-relaxed max-w-3xl mx-auto">
+              Explore existing concerns and future opportunities
+              identified by members of the community. Select a location
+              on the map to learn more.
+            </p>
+          </div>
+
+          <div className="border border-forest rounded-lg overflow-hidden bg-white shadow-sm">
+            <CommunityFeedbackMap />
+          </div>
+
+        </div>
       </div>
     </section>
   )
