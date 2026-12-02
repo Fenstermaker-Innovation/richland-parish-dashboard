@@ -4,6 +4,7 @@ const NAV_LINKS = [
   { label: "About", href: "#about" },
   { label: "Timeline", href: "#timeline" },
   { label: "Community Voice", href: "#community-voice" },
+  { label: "Community Feedback", href: "#community-feedback" },
   // { label: "Documents", href: "#documents" },
   { label: "Get Involved", href: "#stay-engaged" },
   { label: "Events", href: "#events" },
