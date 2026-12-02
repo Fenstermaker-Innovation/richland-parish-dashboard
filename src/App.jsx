@@ -3,6 +3,7 @@ import HeroSection from "./components/HeroSection.jsx"
 import AboutSection from "./components/AboutSection.jsx"
 import TimelineSection from "./components/TimelineSection.jsx"
 import CommunityVoiceSection from "./components/CommunityVoiceSection.jsx"
+import CommunityFeedbackSection from "./CommunityFeedbackSection.jsx"
 import LearnSection from "./components/LearnSection.jsx"
 import ExistingConditionsSection from "./components/ExistingConditionsSection.jsx"
 import LandUseSection from "./components/LandUseSection.jsx"
@@ -14,8 +15,6 @@ import LiveResponsesSection from "./components/LiveResponsesSection.jsx"
 import Footer from "./components/Footer.jsx"
 import BottomBar from "./components/BottomBar.jsx"
 
-
-
 export default function App() {
   return (
     <div className="min-h-screen pb-14">
@@ -25,6 +24,7 @@ export default function App() {
         <AboutSection />
         <TimelineSection />
         <CommunityVoiceSection />
+        <CommunityFeedbackSection />
         <LearnSection />
         <ExistingConditionsSection />
 
