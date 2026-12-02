@@ -28,7 +28,7 @@ export default function CommunityFeedbackMap() {
     const legendExpand = new Expand({
       view: view,
       content: legend,
-      expanded: false,
+      expanded: true,
       expandTooltip: "Show legend"
     })
 
