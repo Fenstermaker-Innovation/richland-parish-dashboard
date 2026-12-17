@@ -24,7 +24,7 @@ export default function App() {
         <AboutSection />
         <TimelineSection />
         <CommunityVoiceSection />
-        <CommunityFeedbackSection />
+       {/* <CommunityFeedbackSection /> */}
         <LearnSection />
         <ExistingConditionsSection />
 
