@@ -4,17 +4,48 @@ export default function CommunityVoiceSection() {
       <div className="max-w-5xl mx-auto">
 
         <div className="text-center mb-14">
-          <p className="section-label text-brown">Community Voice</p>
+          <p className="section-label text-brown">
+            Unified Development Code
+          </p>
 
           <h2 className="font-serif text-forest text-4xl lg:text-5xl font-semibold mb-5">
-            Development Code
+            Richland Parish Draft Interim Unified Development Code
           </h2>
 
-          <p className="font-sans text-forest text-base max-w-xl mx-auto leading-relaxed">
-            Review the draft Development Code and accompanying
-            Fact Sheet and FAQ to learn more about the proposed
-            regulations for Richland Parish.
+          <p className="font-sans text-forest text-base max-w-3xl mx-auto leading-relaxed">
+            Please submit questions and comments by mail, in-person drop
+            off, email or phone.{" "}
+            <strong>
+              Social media comments will be logged but will not be notated
+              as a formal comment or edit for the UDC.
+            </strong>
           </p>
+
+          <div className="font-sans text-forest text-base max-w-xl mx-auto mt-8 space-y-4 leading-relaxed">
+            <div>
+              <p className="font-semibold underline">Mail/Drop Off:</p>
+              <p>Richland Parish Police Jury</p>
+              <p>35 Lynn Gayle Robertson Rd</p>
+              <p>Rayville, LA 71269</p>
+            </div>
+
+            <div>
+              <p className="font-semibold underline">Email:</p>
+              <a
+                href="mailto:Contact@RootedinRichland.com"
+                className="underline"
+              >
+                Contact@RootedinRichland.com
+              </a>
+            </div>
+
+            <div>
+              <p className="font-semibold underline">Phone:</p>
+              <a href="tel:3185324609" className="underline">
+                318-532-4609
+              </a>
+            </div>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
