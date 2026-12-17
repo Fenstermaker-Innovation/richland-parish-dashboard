@@ -48,7 +48,7 @@ export default function CommunityVoiceSection() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-3 gap-6">
 
           <div className="bg-ivory border border-forest/30 rounded-lg p-8 flex flex-col">
             <h3 className="font-serif text-forest text-2xl font-semibold mb-4">
@@ -87,6 +87,27 @@ export default function CommunityVoiceSection() {
               className="btn-primary text-center rounded-md"
             >
               View Fact Sheet and FAQ (PDF)
+            </a>
+          </div>
+
+          <div className="bg-ivory border border-forest/30 rounded-lg p-8 flex flex-col">
+            <h3 className="font-serif text-forest text-2xl font-semibold mb-4">
+              Draft Existing Development Districts
+            </h3>
+
+            <p className="font-sans text-charcoal leading-relaxed mb-6 flex-grow">
+              View the draft development districts map for
+              Richland Parish. Open the full-resolution map
+              in a new tab to zoom in on individual parcels.
+            </p>
+
+            <a
+              href={`${import.meta.env.BASE_URL}documents/DevelopmentDistricts_122026.jpg`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary text-center rounded-md"
+            >
+              View Full Map
             </a>
           </div>
 
