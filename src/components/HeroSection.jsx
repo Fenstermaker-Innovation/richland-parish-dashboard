@@ -38,7 +38,7 @@ export default function HeroSection() {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <a href="#community-voice" className="btn-primary text-center">
-            Share Your Voice
+            Review Draft Code
           </a>
           <a href="#learn" className="btn-outline text-center">
             Learn More
