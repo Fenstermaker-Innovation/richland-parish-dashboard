@@ -82,7 +82,7 @@ export default function Header() {
         <div className="hidden lg:flex items-center gap-4 flex-shrink-0">
           <TranslateWidget />
           <a href="#community-voice" className="btn-header text-xs whitespace-nowrap">
-            Share Your Voice
+            Review Draft Code
           </a>
         </div>
 
@@ -112,7 +112,7 @@ export default function Header() {
             </a>
           ))}
           <a href="#community-voice" className="btn-header text-center text-xs mt-2" onClick={() => setMenuOpen(false)}>
-            Share Your Voice
+            Review Draft Code
           </a>
           <div className="pt-2 border-t border-eucalyptus/20">
             <TranslateWidget />
